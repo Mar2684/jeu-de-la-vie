@@ -1,0 +1,46 @@
+html, body {
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(255, 245, 229);
+}
+.ligne {
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+}
+.colonne {
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+#écran_controle {
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    width: calc(100vw - 100vh);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+#écran_controle p {
+    font-size: 2.7vw;
+    font-weight: bold;
+}
+#écran_controle button {
+    width: 10vw;
+    height: 10vw;
+    border-radius: 5vw;
+    font-size: 2vw;
+    border-width: 3px;
+    background-color: rgb(240, 226, 203);
+}
+#écran_controle button:hover {
+    background-color: rgb(209, 195, 172);
+}
+#option_button {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}

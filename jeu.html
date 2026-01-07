@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Titre de la page</title>
+  <link rel="stylesheet" href="jeu.css">
+  <script src="jeu.js"></script>
+</head>
+<body>
+  <div id="plateau"></div>
+  <div id="écran_controle">
+    <p>Sélectionner les cases de départs</p>
+    <div id="option_button">
+      <button id="reset" onclick="reset()">Reset</button>
+      <button id="random" onclick="random()">Random</button>
+    </div>
+    <button id="go" onclick="throw_game()">Go</button>
+    <button id="stop" onclick="stop_game()" style="display: none;">Stop</button>
+  </div>
+</body>
+</html>
